@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pizza Cheese - Contact</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {font-family:Franklin Gothic;}
+          header {
+   width: 100%;
+   color: white;
+   background: black;
+   padding: 20px 60px;
+   z-index: 1000;
+   justify-content: space-between;
+   top: 0;
+   left: 0;
+   position: fixed;
+   align-items: center;
+   display: flex;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+  }
+  nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-size: 15px;
+  }
+
+   .contact-section {
+        width: 100%;
+        min-height: 810px;
+        padding: 52px 6.1%;
+        display: grid;
+        grid-template-columns: 38% 1fr;
+        gap: 7.5%;
+    }
+
+    h1, h2 {
+        margin: 0;
+    }
+
+    .left h2,
+    .right h2 {
+        font-size: 36px;
+        margin-bottom: 50px;
+    }
+
+    .info-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 38px;
+    }
+
+    .icon {
+        width: 48px;
+        font-size: 20px;
+        line-height: 1;
+        margin-top: 1px;
+    }
+
+    .info-content h3 {
+        font-size: 15px;
+        margin: 0 0 7px;
+    }
+
+    .info-content p {
+        margin: 0;
+        color: #a87853;
+        font-size: 15px;
+        line-height: 1.55;
+    }
+
+    .social-title {
+        font-size: 20px;
+        margin-top: 63px;
+        margin-bottom: 27px;
+    }
+
+    .social-buttons {
+        display: flex;
+        gap: 18px;
+    }
+
+    .social-buttons a {
+        text-decoration: none;
+        color: #a87853;
+        border: 1px solid #e3d6cd;
+        border-radius: 12px;
+        padding: 13px 23px;
+        font-size: 15px;
+        background: #fff;
+    }
+
+    .right h2 {
+        margin-bottom: 51px;
+    }
+
+    .form-group {
+        margin-bottom: 31px;
+    }
+
+    label {
+        display: block;
+        font-size: 15px;
+        margin-bottom: 14px;
+    }
+
+    input,
+    textarea {
+        width: 80%;
+        border: 1px solid #e3d6cd;
+        border-radius: 13px;
+        background: #fff;
+        padding: 20px 24px;
+        font-size: 15px;
+        outline: none;
+    }
+
+    input {
+        height: 30px;
+    }
+
+    textarea {
+        height: 100px;
+        resize: none;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+        color: #9ba5b8;
+    }
+
+    button {
+        width: 50%;
+        height: 50px;
+        border: 0;
+        border-radius: 13px;
+        background: #ec591b;
+        color: white;
+        font-size: 15px;
+        cursor: pointer;
+        margin-top: 8px;
+    }
+
+    button:hover {
+        background: #d94f16;
+    }
+
+    @media (max-width: 900px) {
+        .contact-section {
+            grid-template-columns: 1fr;
+            gap: 50px;
+        }
+    }
+    .mnbytr {
+         height: 50px;
+         width: 80%;
+        border: 0;
+        border-radius: 13px;
+        background: #ec591b;
+        color: white;
+        font-size: 15px;
+        cursor: pointer;
+        margin-top: 8px;
+
+    }
+    </style>
+</head>
+<body>
+    <header >
+          <h2>
+            Pizza <span style="color: #fc7f03;"> Cheese</span>
+          </h2>
+          <nav>
+              <a href="../index.html">Home</a>
+              <a href="cars.html">Menu</a>
+              <a href="about.html">About</a>
+              <a href="contact.html"><span style="color: #fc7f03;">Contact</a></span>
+              <a href="contact.html"><span style="background: #fc7f03; width: 40px; padding: 15px; border-radius: 15px;">Order Now</a></span>
+
+</nav>
+</header>
+
+
+<section class="contact-section" style="margin-top: 150px;">
+
+    <div class="left">
+        <h2>Restaurant Info</h2>
+
+        <div class="info-item">
+            <div class="icon">📍</div>
+            <div class="info-content">
+                <h3>Address</h3>
+                <p>42 Maple Street, Downtown<br>New York, NY 10001</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="icon">📞</div>
+            <div class="info-content">
+                <h3>Phone</h3>
+                <p>+1 (555) 234-5678</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="icon">✉️</div>
+            <div class="info-content">
+                <h3>Email</h3>
+                <p>hello@tastebite.com</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="icon">◷</div>
+            <div class="info-content">
+                <h3>Opening Hours</h3>
+                <p>Monday – Sunday<br>10:00 AM – 10:00 PM</p>
+            </div>
+        </div>
+
+        <h3 class="social-title">Follow Us</h3>
+
+        <div class="social-buttons">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+    </div>
+
+
+    <div class="right">
+        <h2>Send a Message</h2>
+
+        <form>
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" placeholder="YOUR NAME" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="your email@example.com" required>
+            </div>
+
+                       <div class="form-group">
+                <label> Select Order </label>
+
+                <select class="mnbytr">
+                    <option>Smash Burger</option>
+                    <option>Double Stack Burger</option>
+                    <option>BBQ</option>
+                    <option>Grilled Chicken Platter</option>
+                    <option>Spaghetti</option>
+                    <option>Creamy Broccoli Penne</option>
+                    <option>Club Sandwich</option>
+                    <option>Stacked Deli Sub</option>
+                    <option>French Fries</option>
+                    <option>Vanilla Ice Cream</option>
+                    <option>Mango Juice</option>
+                    <option>Orange Juice</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Address</label>
+                <textarea placeholder="Write your address here..." required></textarea>
+            </div>
+
+            <button type="submit"><a href="team.html" style="color: white; text-decoration: none;">Send Order</a></button>
+        </form>
+    </div>
+
+</section>
+</body>
+</html>

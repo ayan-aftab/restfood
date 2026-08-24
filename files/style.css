@@ -1,0 +1,221 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ }
+  body {font-family: Franklin Gothic;}
+
+  header {
+   width: 100%;
+   color: white;
+   background: black;
+   padding: 20px 60px;
+   z-index: 1000;
+   justify-content: space-between;
+   top: 0;
+   left: 0;
+   position: fixed;
+   align-items: center;
+   display: flex;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+  }
+  nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-size: 15px;
+  }
+.right img {
+  width: 100%;
+  border-radius:20px;
+}
+#home {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 60px 10px;
+  gap:30px;
+}
+ .left {
+  width:55%;
+}
+.right { 
+  width:50%;
+}
+
+.btn1 {
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  text-decoration: none;
+  color: black;
+  font-size:15px;
+  color:#fff;
+}
+
+  .btn2 {
+      border:3px solid ;
+      padding: 8px 20px ;
+  border-radius:10px;
+  text-decoration: none;
+  color: black;
+  font-size:15px;
+  background:#fc7f03;
+  }
+  .gghi {
+    border:1px solid ;
+     color: black;
+    border-radius: 15px;
+  }
+  .view {
+        text-decoration: none;
+        color: white;
+  }
+
+  .button {
+         padding: 5px 10px;
+         width: 250px;         
+        background: linear-gradient(to right,#14AEDE,#5C92E7,#8B59F4);
+        border: none;
+        border-radius: 5px;
+        font-size: 15px;
+        margin-bottom: 20px;
+  }
+         .bttn {
+         padding: 5px 10px;
+         width: 20%;
+         align-items: center;
+         background: linear-gradient(to right,#14AEDE,#5C92E7,#8B59F4);
+         border: none;
+         border-radius: 5px;
+         font-size: 15px;
+         margin-left: %;
+         height: 35px;
+
+         }
+
+
+      .vew {
+        text-decoration: none;
+        color: black;
+      } 
+       .menu {
+            width: 90%;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 42px;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #eaded4;
+            border-radius: 17px;
+            overflow: hidden;
+            min-height: 537px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 288px;
+            display: block;
+            object-fit: cover;
+        }
+
+        .content {
+            padding: 34px 29px 30px 29px;
+            position: relative;
+            min-height: 247px;
+        }
+
+        .title {
+            margin: 0 0 12px 0;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 25px;
+            line-height: 1.15;
+            color: #071c31;
+            font-weight: 500;
+        }
+
+        .description {
+            margin: 0;
+            width: 95%;
+            color: #ad7b59;
+            font-size: 17px;
+            line-height: 1.55;
+            letter-spacing: 0.1px;
+        }
+
+        .bottom {
+            position: absolute;
+            left: 29px;
+            right: 29px;
+            bottom: 30px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .price {
+            color: #e94f18;
+            font-size: 27px;
+            font-weight: 700;
+        }
+
+        .order {
+          text-decoration: none;
+            border: none;
+            border-radius: 12px;
+            background: #eb501b;
+            color: white;
+            font-size: 15px;
+            font-weight: 600;
+            padding: 15px 25px;
+            cursor: pointer;
+        }
+
+        .order:hover {
+            background: #d94512;
+        }
+
+        @media (max-width: 1100px) {
+            body {
+                padding: 40px;
+            }
+
+            .menu {
+                gap: 20px;
+            }
+
+            .title {
+                font-size: 15px;
+            }
+
+            .description {
+                font-size: 15px;
+            }
+
+            .price {
+                font-size: 15px;
+            }
+
+            .order {
+              text-decoration: none;
+              color: white;
+                font-size: 15px;
+                padding: 13px 18px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .menu {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                max-width: 560px;
+                margin: auto;
+            }
+        }
